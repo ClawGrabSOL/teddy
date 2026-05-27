@@ -32,13 +32,13 @@ function seedTrades(): FuturesTrade[] {
   const states: TeddyState[] = ["EXCITED","BARKING","ZOOMIES","ALERT","EXCITED","STARING_AT_WALL","BARKING","EXCITED"];
   const leverages = [10,10,25,15,15,20,10,15];
   const tweets = [
-    "tail wagging. hr elevated. opened long BTC-PERP @ $83,420 with 10x leverage. teddy is bullish.",
-    "bark event detected. closing long BTC @ $84,100. locking gains. treat time. 🍖",
+    "tail wagging. hr elevated. opened long BTC-PERP @ $75,150 with 10x leverage. teddy is bullish.",
+    "bark event detected. closing long BTC @ $75,820. locking gains. treat time. 🍖",
     "ZOOMIES DETECTED. 25x long BTC-PERP. maximum conviction. we are so back.",
-    "ears back. barking at the chart. shorting BTC @ $83,800. 15x. teddy smells danger.",
-    "collar registered calm signal. closed short @ $83,200. good boy trade.",
+    "ears back. barking at the chart. shorting BTC @ $75,480. 15x. teddy smells danger.",
+    "collar registered calm signal. closed short @ $74,920. good boy trade.",
     "teddy has been staring at the east wall for 6 minutes. opened long BTC. the void spoke.",
-    "closed long BTC @ $84,600. locking in gains. back to napping.",
+    "closed long BTC @ $76,310. locking in gains. back to napping.",
     "hr up to 112bpm. gyro spiking. opening long. 15x leverage.",
   ];
   return sides.map((side, i) => {
@@ -185,7 +185,7 @@ export default function Dashboard() {
   const stateInfo = STATE_LABELS[state];
   const hrData    = bio.slice(-50).map((f, i) => ({ i, v: f.hr_bpm }));
   const accelData = bio.slice(-50).map((f, i) => ({ i, v: f.accel_rms }));
-  const priceChange24h = +((btcPrice - 81_200) / 81_200 * 100).toFixed(2);
+  const priceChange24h = +((btcPrice - 76_300) / 76_300 * 100).toFixed(2);
 
   return (
     <div className="min-h-screen p-4 md:p-6 scanline text-sm">

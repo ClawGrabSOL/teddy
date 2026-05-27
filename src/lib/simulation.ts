@@ -53,11 +53,11 @@ export interface OpenPosition {
 }
 
 // ── BTC price simulation ──────────────────────────────────────────────────────
-let _btcPrice = 83_420 + (Math.random() - 0.5) * 2000;
+let _btcPrice = 75_150 + (Math.random() - 0.5) * 2000;
 export function getBtcPrice(): number { return _btcPrice; }
 export function tickBtcPrice(): number {
   _btcPrice += (Math.random() - 0.5) * 180;
-  _btcPrice = Math.max(70_000, Math.min(100_000, _btcPrice));
+  _btcPrice = Math.max(60_000, Math.min(90_000, _btcPrice));
   return _btcPrice;
 }
 
