@@ -194,7 +194,7 @@ export default function Dashboard() {
       <header className="flex items-center justify-between mb-5">
         <div className="flex items-center gap-4">
           <div className="relative">
-            <Image src="/teddy.jpg" alt="Teddy" width={52} height={52}
+            <Image src="/teddy.png" alt="Teddy" width={52} height={52}
               className="rounded-full object-cover border-2" style={{ borderColor: stateInfo.color }} />
             <div className="absolute -bottom-1 -right-1 w-3 h-3 rounded-full border-2 border-black pulse-green"
               style={{ background: stateInfo.color }} />
